@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:53:27.707Z",
+  "generatedAt": "2026-12-14T22:28:34.797Z",
   "timezone": "Europe/Berlin",
   "stayWindow": {
     "checkIn": "2026-12-19",
@@ -12,7 +12,7 @@
   "weather": {
     "sourceName": "Open-Meteo",
     "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.405&daily=temperature_2m_max%2Ctemperature_2m_min%2Capparent_temperature_max%2Cprecipitation_probability_max&forecast_days=16&timezone=Europe%2FBerlin",
-    "status": "ok",
+    "status": "fallback",
     "days": [
       {
         "date": "2026-12-13",
@@ -134,7 +134,8 @@
       "peakMaxTempC": 9.2,
       "hotDayCount": 0,
       "messageZh": "暂无高温触发：未来 16 天柏林最高约 9.2°C（2026-12-15）。"
-    }
+    },
+    "message": "天气抓取失败，已使用上次缓存：429 Too Many Requests: {\"error\":true,\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\"}"
   },
   "sourceStatus": {
     "price": {
@@ -151,14 +152,14 @@
   "items": [
     {
       "id": "tropical-islands-resort",
-      "updatedAt": "2026-12-13T19:53:27.707Z",
+      "updatedAt": "2026-12-14T22:28:34.797Z",
       "weatherBoost": false,
       "recommendationLabelZh": "天气未触发高温加权，按常规短住候选观察。",
       "price": {
         "status": "unknown",
         "provider": "SerpApi Google Hotels",
         "sourceUrl": "https://www.google.com/travel/hotels?q=Tropical+Islands+Resort+Krausnick%2C+Brandenburg",
-        "fetchedAt": "2026-12-13T19:53:29.021Z",
+        "fetchedAt": "2026-12-14T22:28:36.322Z",
         "messageZh": "已查询 Google Hotels，但没有稳定匹配到该酒店；请打开检查入口复核。"
       },
       "reviews": {
@@ -169,19 +170,19 @@
         "signals": [],
         "snippets": [],
         "messageZh": "近期评论查询失败，暂用人工风险点：You must enable Billing on the Google Cloud Project at https://console.cloud.google.com/project/_/billing/enable Learn more at https://developers.google.com/maps/gmp-get-started",
-        "fetchedAt": "2026-12-13T19:53:27.789Z"
+        "fetchedAt": "2026-12-14T22:28:34.906Z"
       }
     },
     {
       "id": "van-der-valk-berlin-brandenburg",
-      "updatedAt": "2026-12-13T19:53:27.707Z",
+      "updatedAt": "2026-12-14T22:28:34.797Z",
       "weatherBoost": false,
       "recommendationLabelZh": "天气未触发高温加权，按常规短住候选观察。",
       "price": {
         "status": "unknown",
         "provider": "SerpApi Google Hotels",
         "sourceUrl": "https://www.google.com/travel/hotels?q=Van+der+Valk+Hotel+Berlin+Brandenburg+Blankenfelde-Mahlow",
-        "fetchedAt": "2026-12-13T19:53:30.216Z",
+        "fetchedAt": "2026-12-14T22:28:38.349Z",
         "messageZh": "已查询 Google Hotels，但没有稳定匹配到该酒店；请打开检查入口复核。"
       },
       "reviews": {
@@ -192,19 +193,19 @@
         "signals": [],
         "snippets": [],
         "messageZh": "近期评论查询失败，暂用人工风险点：You must enable Billing on the Google Cloud Project at https://console.cloud.google.com/project/_/billing/enable Learn more at https://developers.google.com/maps/gmp-get-started",
-        "fetchedAt": "2026-12-13T19:53:29.022Z"
+        "fetchedAt": "2026-12-14T22:28:36.322Z"
       }
     },
     {
       "id": "sunday-resort-schwielowsee",
-      "updatedAt": "2026-12-13T19:53:27.707Z",
+      "updatedAt": "2026-12-14T22:28:34.797Z",
       "weatherBoost": false,
       "recommendationLabelZh": "天气未触发高温加权，按常规短住候选观察。",
       "price": {
         "status": "unknown",
         "provider": "SerpApi Google Hotels",
         "sourceUrl": "https://www.google.com/travel/hotels?q=Sunday+Resort+Schwielowsee+Werder+%28Havel%29",
-        "fetchedAt": "2026-12-13T19:53:31.940Z",
+        "fetchedAt": "2026-12-14T22:28:41.298Z",
         "messageZh": "已查询 Google Hotels，但没有稳定匹配到该酒店；请打开检查入口复核。"
       },
       "reviews": {
@@ -215,19 +216,19 @@
         "signals": [],
         "snippets": [],
         "messageZh": "近期评论查询失败，暂用人工风险点：You must enable Billing on the Google Cloud Project at https://console.cloud.google.com/project/_/billing/enable Learn more at https://developers.google.com/maps/gmp-get-started",
-        "fetchedAt": "2026-12-13T19:53:30.216Z"
+        "fetchedAt": "2026-12-14T22:28:38.349Z"
       }
     },
     {
       "id": "seminaris-seehotel-potsdam",
-      "updatedAt": "2026-12-13T19:53:27.707Z",
+      "updatedAt": "2026-12-14T22:28:34.797Z",
       "weatherBoost": false,
       "recommendationLabelZh": "天气未触发高温加权，按常规短住候选观察。",
       "price": {
         "status": "unknown",
         "provider": "SerpApi Google Hotels",
         "sourceUrl": "https://www.google.com/travel/hotels?q=Seminaris+SeeHotel+Potsdam+Potsdam%2C+Templiner+See",
-        "fetchedAt": "2026-12-13T19:53:36.231Z",
+        "fetchedAt": "2026-12-14T22:28:43.118Z",
         "messageZh": "已查询 Google Hotels，但没有稳定匹配到该酒店；请打开检查入口复核。"
       },
       "reviews": {
@@ -238,19 +239,19 @@
         "signals": [],
         "snippets": [],
         "messageZh": "近期评论查询失败，暂用人工风险点：You must enable Billing on the Google Cloud Project at https://console.cloud.google.com/project/_/billing/enable Learn more at https://developers.google.com/maps/gmp-get-started",
-        "fetchedAt": "2026-12-13T19:53:31.940Z"
+        "fetchedAt": "2026-12-14T22:28:41.299Z"
       }
     },
     {
       "id": "resort-mark-brandenburg",
-      "updatedAt": "2026-12-13T19:53:27.707Z",
+      "updatedAt": "2026-12-14T22:28:34.797Z",
       "weatherBoost": false,
       "recommendationLabelZh": "天气未触发高温加权，按常规短住候选观察。",
       "price": {
         "status": "unknown",
         "provider": "SerpApi Google Hotels",
         "sourceUrl": "https://www.google.com/travel/hotels?q=Resort+Mark+Brandenburg+%26+Fontane+Therme+Neuruppin",
-        "fetchedAt": "2026-12-13T19:53:37.597Z",
+        "fetchedAt": "2026-12-14T22:28:45.370Z",
         "messageZh": "已查询 Google Hotels，但没有稳定匹配到该酒店；请打开检查入口复核。"
       },
       "reviews": {
@@ -261,19 +262,19 @@
         "signals": [],
         "snippets": [],
         "messageZh": "近期评论查询失败，暂用人工风险点：You must enable Billing on the Google Cloud Project at https://console.cloud.google.com/project/_/billing/enable Learn more at https://developers.google.com/maps/gmp-get-started",
-        "fetchedAt": "2026-12-13T19:53:36.231Z"
+        "fetchedAt": "2026-12-14T22:28:43.119Z"
       }
     },
     {
       "id": "hotel-doellnsee-schorfheide",
-      "updatedAt": "2026-12-13T19:53:27.707Z",
+      "updatedAt": "2026-12-14T22:28:34.797Z",
       "weatherBoost": false,
       "recommendationLabelZh": "天气未触发高温加权，按常规短住候选观察。",
       "price": {
         "status": "unknown",
         "provider": "SerpApi Google Hotels",
         "sourceUrl": "https://www.google.com/travel/hotels?q=Hotel+D%C3%B6llnsee-Schorfheide+Templin+%2F+Schorfheide",
-        "fetchedAt": "2026-12-13T19:53:39.635Z",
+        "fetchedAt": "2026-12-14T22:28:47.330Z",
         "bookingLink": "http://www.doellnsee.de/",
         "messageZh": "已查询但未返回明确价格；可能无房、价格隐藏或匹配不完整。"
       },
@@ -285,19 +286,19 @@
         "signals": [],
         "snippets": [],
         "messageZh": "近期评论查询失败，暂用人工风险点：You must enable Billing on the Google Cloud Project at https://console.cloud.google.com/project/_/billing/enable Learn more at https://developers.google.com/maps/gmp-get-started",
-        "fetchedAt": "2026-12-13T19:53:37.597Z"
+        "fetchedAt": "2026-12-14T22:28:45.370Z"
       }
     },
     {
       "id": "aspria-berlin-kudamm",
-      "updatedAt": "2026-12-13T19:53:27.707Z",
+      "updatedAt": "2026-12-14T22:28:34.797Z",
       "weatherBoost": false,
       "recommendationLabelZh": "天气未触发高温加权，按常规短住候选观察。",
       "price": {
         "status": "unknown",
         "provider": "SerpApi Google Hotels",
         "sourceUrl": "https://www.google.com/travel/hotels?q=Aspria+Berlin+Ku%27damm+Berlin-Halensee+%2F+Ku%27damm",
-        "fetchedAt": "2026-12-13T19:53:41.449Z",
+        "fetchedAt": "2026-12-14T22:28:49.303Z",
         "messageZh": "已查询 Google Hotels，但没有稳定匹配到该酒店；请打开检查入口复核。"
       },
       "reviews": {
@@ -308,19 +309,19 @@
         "signals": [],
         "snippets": [],
         "messageZh": "近期评论查询失败，暂用人工风险点：You must enable Billing on the Google Cloud Project at https://console.cloud.google.com/project/_/billing/enable Learn more at https://developers.google.com/maps/gmp-get-started",
-        "fetchedAt": "2026-12-13T19:53:39.635Z"
+        "fetchedAt": "2026-12-14T22:28:47.331Z"
       }
     },
     {
       "id": "hotel-palace-berlin",
-      "updatedAt": "2026-12-13T19:53:27.707Z",
+      "updatedAt": "2026-12-14T22:28:34.797Z",
       "weatherBoost": false,
       "recommendationLabelZh": "天气未触发高温加权，按常规短住候选观察。",
       "price": {
         "status": "unknown",
         "provider": "SerpApi Google Hotels",
         "sourceUrl": "https://www.google.com/travel/hotels?q=Hotel+Palace+Berlin+Berlin-Charlottenburg",
-        "fetchedAt": "2026-12-13T19:53:44.418Z",
+        "fetchedAt": "2026-12-14T22:28:51.850Z",
         "bookingLink": "https://www.palace.de/",
         "messageZh": "已查询但未返回明确价格；可能无房、价格隐藏或匹配不完整。"
       },
@@ -332,7 +333,7 @@
         "signals": [],
         "snippets": [],
         "messageZh": "近期评论查询失败，暂用人工风险点：You must enable Billing on the Google Cloud Project at https://console.cloud.google.com/project/_/billing/enable Learn more at https://developers.google.com/maps/gmp-get-started",
-        "fetchedAt": "2026-12-13T19:53:41.450Z"
+        "fetchedAt": "2026-12-14T22:28:49.303Z"
       }
     }
   ]
