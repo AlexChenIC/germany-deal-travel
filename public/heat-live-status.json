@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:55:06.785Z",
+  "generatedAt": "2026-12-22T12:38:17.447Z",
   "timezone": "Europe/Berlin",
   "stayWindow": {
     "checkIn": "2026-12-26",
@@ -15,125 +15,125 @@
     "status": "ok",
     "days": [
       {
-        "date": "2026-12-21",
-        "maxTempC": 6.8,
-        "minTempC": 3.3,
-        "apparentMaxTempC": 4.8,
-        "precipitationProbabilityMax": 0
-      },
-      {
         "date": "2026-12-22",
         "maxTempC": 5.1,
         "minTempC": 1.6,
-        "apparentMaxTempC": 3,
-        "precipitationProbabilityMax": 0
+        "apparentMaxTempC": 2.9,
+        "precipitationProbabilityMax": 3
       },
       {
         "date": "2026-12-23",
-        "maxTempC": 5.1,
-        "minTempC": 1.9,
-        "apparentMaxTempC": 2.3,
-        "precipitationProbabilityMax": 78
+        "maxTempC": 5.4,
+        "minTempC": 0.7,
+        "apparentMaxTempC": 2.6,
+        "precipitationProbabilityMax": 85
       },
       {
         "date": "2026-12-24",
-        "maxTempC": 8.7,
-        "minTempC": 5,
-        "apparentMaxTempC": 5.4,
-        "precipitationProbabilityMax": 79
+        "maxTempC": 8,
+        "minTempC": 5.4,
+        "apparentMaxTempC": 6,
+        "precipitationProbabilityMax": 83
       },
       {
         "date": "2026-12-25",
-        "maxTempC": 9.4,
-        "minTempC": 3.8,
-        "apparentMaxTempC": 7.7,
-        "precipitationProbabilityMax": 29
+        "maxTempC": 10.4,
+        "minTempC": 6.3,
+        "apparentMaxTempC": 9.3,
+        "precipitationProbabilityMax": 28
       },
       {
         "date": "2026-12-26",
-        "maxTempC": 10.7,
-        "minTempC": 3,
-        "apparentMaxTempC": 9.4,
-        "precipitationProbabilityMax": 22
+        "maxTempC": 10.4,
+        "minTempC": 7.6,
+        "apparentMaxTempC": 9.1,
+        "precipitationProbabilityMax": 20
       },
       {
         "date": "2026-12-27",
-        "maxTempC": 8.9,
-        "minTempC": 5.7,
-        "apparentMaxTempC": 7.3,
-        "precipitationProbabilityMax": 30
+        "maxTempC": 7.6,
+        "minTempC": 5.3,
+        "apparentMaxTempC": 5.4,
+        "precipitationProbabilityMax": 48
       },
       {
         "date": "2026-12-28",
-        "maxTempC": 9.1,
-        "minTempC": 5.8,
-        "apparentMaxTempC": 4,
-        "precipitationProbabilityMax": 49
+        "maxTempC": 9.6,
+        "minTempC": 6.7,
+        "apparentMaxTempC": 6.1,
+        "precipitationProbabilityMax": 39
       },
       {
         "date": "2026-12-29",
-        "maxTempC": 8.3,
-        "minTempC": 4.8,
-        "apparentMaxTempC": 3.9,
-        "precipitationProbabilityMax": 59
+        "maxTempC": 9.3,
+        "minTempC": 6.5,
+        "apparentMaxTempC": 5.4,
+        "precipitationProbabilityMax": 37
       },
       {
         "date": "2026-12-30",
-        "maxTempC": 5.8,
-        "minTempC": 1.1,
-        "apparentMaxTempC": 0.5,
-        "precipitationProbabilityMax": 42
+        "maxTempC": 8,
+        "minTempC": 3.2,
+        "apparentMaxTempC": 3.4,
+        "precipitationProbabilityMax": 31
       },
       {
         "date": "2026-12-31",
-        "maxTempC": 4.3,
-        "minTempC": 1.1,
-        "apparentMaxTempC": -0.6,
-        "precipitationProbabilityMax": 25
+        "maxTempC": 5.2,
+        "minTempC": 1.7,
+        "apparentMaxTempC": 0.2,
+        "precipitationProbabilityMax": 26
       },
       {
         "date": "2027-01-01",
-        "maxTempC": 3.8,
-        "minTempC": 0.9,
-        "apparentMaxTempC": -0.2,
-        "precipitationProbabilityMax": 24
+        "maxTempC": 4,
+        "minTempC": -1.7,
+        "apparentMaxTempC": 0.9,
+        "precipitationProbabilityMax": 18
       },
       {
         "date": "2027-01-02",
-        "maxTempC": 2.2,
-        "minTempC": -0.6,
-        "apparentMaxTempC": -2,
-        "precipitationProbabilityMax": 12
+        "maxTempC": 2.6,
+        "minTempC": -1.7,
+        "apparentMaxTempC": -1.8,
+        "precipitationProbabilityMax": 25
       },
       {
         "date": "2027-01-03",
-        "maxTempC": 2.2,
-        "minTempC": -0.7,
-        "apparentMaxTempC": -2.3,
+        "maxTempC": 5.3,
+        "minTempC": -0.3,
+        "apparentMaxTempC": 1,
         "precipitationProbabilityMax": 24
       },
       {
         "date": "2027-01-04",
-        "maxTempC": 1.2,
-        "minTempC": -0.7,
-        "apparentMaxTempC": -3,
-        "precipitationProbabilityMax": 24
+        "maxTempC": 4.2,
+        "minTempC": 1.8,
+        "apparentMaxTempC": 0.5,
+        "precipitationProbabilityMax": 25
       },
       {
         "date": "2027-01-05",
-        "maxTempC": 0.6,
-        "minTempC": -1.8,
-        "apparentMaxTempC": -4,
+        "maxTempC": 3.2,
+        "minTempC": -0.1,
+        "apparentMaxTempC": 0.1,
+        "precipitationProbabilityMax": 25
+      },
+      {
+        "date": "2027-01-06",
+        "maxTempC": 4.2,
+        "minTempC": 0.4,
+        "apparentMaxTempC": 0,
         "precipitationProbabilityMax": null
       }
     ],
     "trigger": {
       "active": false,
       "level": "none",
-      "peakDate": "2026-12-26",
-      "peakMaxTempC": 10.7,
+      "peakDate": "2026-12-25",
+      "peakMaxTempC": 10.4,
       "hotDayCount": 0,
-      "messageZh": "暂无高温触发：未来 16 天柏林最高约 10.7°C（2026-12-26）。"
+      "messageZh": "暂无高温触发：未来 16 天柏林最高约 10.4°C（2026-12-25）。"
     }
   },
   "sourceStatus": {
@@ -151,14 +151,14 @@
   "items": [
     {
       "id": "tropical-islands-resort",
-      "updatedAt": "2026-12-21T12:55:06.785Z",
+      "updatedAt": "2026-12-22T12:38:17.447Z",
       "weatherBoost": false,
       "recommendationLabelZh": "天气未触发高温加权，按常规短住候选观察。",
       "price": {
         "status": "unknown",
         "provider": "SerpApi Google Hotels",
         "sourceUrl": "https://www.google.com/travel/hotels?q=Tropical+Islands+Resort+Krausnick%2C+Brandenburg",
-        "fetchedAt": "2026-12-21T12:55:10.085Z",
+        "fetchedAt": "2026-12-22T12:38:19.873Z",
         "messageZh": "已查询 Google Hotels，但没有稳定匹配到该酒店；请打开检查入口复核。"
       },
       "reviews": {
@@ -169,19 +169,19 @@
         "signals": [],
         "snippets": [],
         "messageZh": "近期评论查询失败，暂用人工风险点：You must enable Billing on the Google Cloud Project at https://console.cloud.google.com/project/_/billing/enable Learn more at https://developers.google.com/maps/gmp-get-started",
-        "fetchedAt": "2026-12-21T12:55:08.800Z"
+        "fetchedAt": "2026-12-22T12:38:17.679Z"
       }
     },
     {
       "id": "van-der-valk-berlin-brandenburg",
-      "updatedAt": "2026-12-21T12:55:06.785Z",
+      "updatedAt": "2026-12-22T12:38:17.447Z",
       "weatherBoost": false,
       "recommendationLabelZh": "天气未触发高温加权，按常规短住候选观察。",
       "price": {
         "status": "unknown",
         "provider": "SerpApi Google Hotels",
         "sourceUrl": "https://www.google.com/travel/hotels?q=Van+der+Valk+Hotel+Berlin+Brandenburg+Blankenfelde-Mahlow",
-        "fetchedAt": "2026-12-21T12:55:11.895Z",
+        "fetchedAt": "2026-12-22T12:38:22.067Z",
         "messageZh": "已查询 Google Hotels，但没有稳定匹配到该酒店；请打开检查入口复核。"
       },
       "reviews": {
@@ -192,19 +192,19 @@
         "signals": [],
         "snippets": [],
         "messageZh": "近期评论查询失败，暂用人工风险点：You must enable Billing on the Google Cloud Project at https://console.cloud.google.com/project/_/billing/enable Learn more at https://developers.google.com/maps/gmp-get-started",
-        "fetchedAt": "2026-12-21T12:55:10.086Z"
+        "fetchedAt": "2026-12-22T12:38:19.874Z"
       }
     },
     {
       "id": "sunday-resort-schwielowsee",
-      "updatedAt": "2026-12-21T12:55:06.785Z",
+      "updatedAt": "2026-12-22T12:38:17.447Z",
       "weatherBoost": false,
       "recommendationLabelZh": "天气未触发高温加权，按常规短住候选观察。",
       "price": {
         "status": "unknown",
         "provider": "SerpApi Google Hotels",
         "sourceUrl": "https://www.google.com/travel/hotels?q=Sunday+Resort+Schwielowsee+Werder+%28Havel%29",
-        "fetchedAt": "2026-12-21T12:55:13.258Z",
+        "fetchedAt": "2026-12-22T12:38:23.411Z",
         "messageZh": "已查询 Google Hotels，但没有稳定匹配到该酒店；请打开检查入口复核。"
       },
       "reviews": {
@@ -215,19 +215,19 @@
         "signals": [],
         "snippets": [],
         "messageZh": "近期评论查询失败，暂用人工风险点：You must enable Billing on the Google Cloud Project at https://console.cloud.google.com/project/_/billing/enable Learn more at https://developers.google.com/maps/gmp-get-started",
-        "fetchedAt": "2026-12-21T12:55:11.896Z"
+        "fetchedAt": "2026-12-22T12:38:22.067Z"
       }
     },
     {
       "id": "seminaris-seehotel-potsdam",
-      "updatedAt": "2026-12-21T12:55:06.785Z",
+      "updatedAt": "2026-12-22T12:38:17.447Z",
       "weatherBoost": false,
       "recommendationLabelZh": "天气未触发高温加权，按常规短住候选观察。",
       "price": {
         "status": "unknown",
         "provider": "SerpApi Google Hotels",
         "sourceUrl": "https://www.google.com/travel/hotels?q=Seminaris+SeeHotel+Potsdam+Potsdam%2C+Templiner+See",
-        "fetchedAt": "2026-12-21T12:55:14.661Z",
+        "fetchedAt": "2026-12-22T12:38:24.613Z",
         "messageZh": "已查询 Google Hotels，但没有稳定匹配到该酒店；请打开检查入口复核。"
       },
       "reviews": {
@@ -238,19 +238,19 @@
         "signals": [],
         "snippets": [],
         "messageZh": "近期评论查询失败，暂用人工风险点：You must enable Billing on the Google Cloud Project at https://console.cloud.google.com/project/_/billing/enable Learn more at https://developers.google.com/maps/gmp-get-started",
-        "fetchedAt": "2026-12-21T12:55:13.259Z"
+        "fetchedAt": "2026-12-22T12:38:23.411Z"
       }
     },
     {
       "id": "resort-mark-brandenburg",
-      "updatedAt": "2026-12-21T12:55:06.785Z",
+      "updatedAt": "2026-12-22T12:38:17.447Z",
       "weatherBoost": false,
       "recommendationLabelZh": "天气未触发高温加权，按常规短住候选观察。",
       "price": {
         "status": "unknown",
         "provider": "SerpApi Google Hotels",
         "sourceUrl": "https://www.google.com/travel/hotels?q=Resort+Mark+Brandenburg+%26+Fontane+Therme+Neuruppin",
-        "fetchedAt": "2026-12-21T12:55:16.071Z",
+        "fetchedAt": "2026-12-22T12:38:26.001Z",
         "messageZh": "已查询 Google Hotels，但没有稳定匹配到该酒店；请打开检查入口复核。"
       },
       "reviews": {
@@ -261,19 +261,19 @@
         "signals": [],
         "snippets": [],
         "messageZh": "近期评论查询失败，暂用人工风险点：You must enable Billing on the Google Cloud Project at https://console.cloud.google.com/project/_/billing/enable Learn more at https://developers.google.com/maps/gmp-get-started",
-        "fetchedAt": "2026-12-21T12:55:14.662Z"
+        "fetchedAt": "2026-12-22T12:38:24.613Z"
       }
     },
     {
       "id": "hotel-doellnsee-schorfheide",
-      "updatedAt": "2026-12-21T12:55:06.785Z",
+      "updatedAt": "2026-12-22T12:38:17.447Z",
       "weatherBoost": false,
       "recommendationLabelZh": "天气未触发高温加权，按常规短住候选观察。",
       "price": {
         "status": "unknown",
         "provider": "SerpApi Google Hotels",
         "sourceUrl": "https://www.google.com/travel/hotels?q=Hotel+D%C3%B6llnsee-Schorfheide+Templin+%2F+Schorfheide",
-        "fetchedAt": "2026-12-21T12:55:17.978Z",
+        "fetchedAt": "2026-12-22T12:38:27.736Z",
         "bookingLink": "http://www.doellnsee.de/",
         "messageZh": "已查询但未返回明确价格；可能无房、价格隐藏或匹配不完整。"
       },
@@ -285,19 +285,19 @@
         "signals": [],
         "snippets": [],
         "messageZh": "近期评论查询失败，暂用人工风险点：You must enable Billing on the Google Cloud Project at https://console.cloud.google.com/project/_/billing/enable Learn more at https://developers.google.com/maps/gmp-get-started",
-        "fetchedAt": "2026-12-21T12:55:16.072Z"
+        "fetchedAt": "2026-12-22T12:38:26.001Z"
       }
     },
     {
       "id": "aspria-berlin-kudamm",
-      "updatedAt": "2026-12-21T12:55:06.785Z",
+      "updatedAt": "2026-12-22T12:38:17.447Z",
       "weatherBoost": false,
       "recommendationLabelZh": "天气未触发高温加权，按常规短住候选观察。",
       "price": {
         "status": "unknown",
         "provider": "SerpApi Google Hotels",
         "sourceUrl": "https://www.google.com/travel/hotels?q=Aspria+Berlin+Ku%27damm+Berlin-Halensee+%2F+Ku%27damm",
-        "fetchedAt": "2026-12-21T12:55:20.151Z",
+        "fetchedAt": "2026-12-22T12:38:29.564Z",
         "messageZh": "已查询 Google Hotels，但没有稳定匹配到该酒店；请打开检查入口复核。"
       },
       "reviews": {
@@ -308,19 +308,19 @@
         "signals": [],
         "snippets": [],
         "messageZh": "近期评论查询失败，暂用人工风险点：You must enable Billing on the Google Cloud Project at https://console.cloud.google.com/project/_/billing/enable Learn more at https://developers.google.com/maps/gmp-get-started",
-        "fetchedAt": "2026-12-21T12:55:17.978Z"
+        "fetchedAt": "2026-12-22T12:38:27.737Z"
       }
     },
     {
       "id": "hotel-palace-berlin",
-      "updatedAt": "2026-12-21T12:55:06.785Z",
+      "updatedAt": "2026-12-22T12:38:17.447Z",
       "weatherBoost": false,
       "recommendationLabelZh": "天气未触发高温加权，按常规短住候选观察。",
       "price": {
         "status": "unknown",
         "provider": "SerpApi Google Hotels",
         "sourceUrl": "https://www.google.com/travel/hotels?q=Hotel+Palace+Berlin+Berlin-Charlottenburg",
-        "fetchedAt": "2026-12-21T12:55:22.394Z",
+        "fetchedAt": "2026-12-22T12:38:32.363Z",
         "bookingLink": "https://www.palace.de/",
         "messageZh": "已查询但未返回明确价格；可能无房、价格隐藏或匹配不完整。"
       },
@@ -332,7 +332,7 @@
         "signals": [],
         "snippets": [],
         "messageZh": "近期评论查询失败，暂用人工风险点：You must enable Billing on the Google Cloud Project at https://console.cloud.google.com/project/_/billing/enable Learn more at https://developers.google.com/maps/gmp-get-started",
-        "fetchedAt": "2026-12-21T12:55:20.151Z"
+        "fetchedAt": "2026-12-22T12:38:29.565Z"
       }
     }
   ]
